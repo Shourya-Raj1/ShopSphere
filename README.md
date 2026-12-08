@@ -468,11 +468,6 @@ scalability and payment-processing improvements.
 
 ## 👨‍💻 Developer
 
-B.Tech — Computer Science and Engineering
-(Artificial Intelligence and Machine Learning)
-
-Dr. B. C. Roy Engineering College, Durgapur
-
 [GitHub](https://github.com/Shourya-Raj1)
 
 ---
